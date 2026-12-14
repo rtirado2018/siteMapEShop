@@ -1,0 +1,6 @@
+FEATURE: Canvi segur de contrassenya
+SCENARIO: Usuari vol canviar de contrassenya
+GIVEN: L'usuari és a la pantalla d'inici de sessió
+WHEN: Prem "Canviar contrassenya, introdueix la contrassenya actual i després la nova contrassenya"
+AND: Prem el botó "Canviar contrassenya"
+THEN: La contrassenya es subtituida per la nova contrassenya.
