@@ -1,0 +1,6 @@
+FEATURE: Registre d'usuari
+SECENARIO:Un usuari es registra en una app mijançant un correu vàlid i una contrassenya de no menys 8 caràcters.
+GIVEN: L'usuari es troba en la pantall de registre d'usuari.
+WHEN: Introdueix un correu vàlid i que no estigui previament registrat i una contrassenya de mínim 8 caràcters.
+AND: Prem el botó "Registra"
+THEN: Es crea un nou compte per a l'usuari amb el correu i la contrassenya donats.
